@@ -74,7 +74,7 @@
     "n8n-core": "^1.122.55",
     "n8n-workflow": "^1.120.35",
     "prettier": "^3.9.10",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.1",
     "ts-jest": "^29.4.15",
     "typescript": "^5.9.3"
   },
